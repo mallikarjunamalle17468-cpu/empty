@@ -1,0 +1,7 @@
+this is srg filr
+git checkout main
+git checkout -b qa
+git push -u origin qa
+
+git checkout main
+git checkout -b prod
